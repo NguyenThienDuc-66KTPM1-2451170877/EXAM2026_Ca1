@@ -1,0 +1,31 @@
+/* Background toàn trang */
+
+.container-fluid {
+    padding: 20px;
+}
+
+
+.header {
+    background: linear-gradient(90deg, #2f5be7, #4a7ef7) !important;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.header p {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    height: 100%;
+}
